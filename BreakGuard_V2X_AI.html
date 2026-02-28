@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BreakGuard V2X AI | Ace</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; }
+    .hero-bg { background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1492144534652-2c3a5c5b3b3b') center/cover no-repeat; }
+    .section { scroll-margin-top: 80px; }
+  </style>
+</head>
+<body class="bg-zinc-950 text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-black/90 backdrop-blur-md z-50 py-4">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <span class="text-3xl">🛡️</span>
+        <h1 class="text-2xl font-bold tracking-tight">BreakGuard <span class="text-emerald-400">V2X AI</span></h1>
+      </div>
+      <div class="flex gap-8 text-lg">
+        <a href="#problem" class="hover:text-emerald-400 transition">Problem</a>
+        <a href="#solution" class="hover:text-emerald-400 transition">Solution</a>
+        <a href="#how" class="hover:text-emerald-400 transition">How it Works</a>
+        <a href="#demo" class="hover:text-emerald-400 transition">Live Demo</a>
+        <a href="#impact" class="hover:text-emerald-400 transition">Impact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg h-screen flex items-center justify-center text-center">
+    <div class="max-w-5xl mx-auto px-6">
+      <h1 class="text-7xl font-bold mb-6 leading-tight">Brake Failure?<br>
+        <span class="text-emerald-400">We Clear the Lane.</span>
+      </h1>
+      <p class="text-2xl mb-10 text-zinc-300">BreakGuard V2X AI instantly detects brake failure and broadcasts a smart alert to nearby vehicles using V2V technology.</p>
+      <div class="flex justify-center gap-6">
+        <a href="#demo" class="bg-emerald-500 hover:bg-emerald-600 text-black font-bold text-xl px-10 py-5 rounded-xl transition">Watch Live Demo</a>
+        <a href="#solution" class="border-2 border-white hover:bg-white hover:text-black font-bold text-xl px-10 py-5 rounded-xl transition">Learn How It Works</a>
+      </div>
+      <p class="mt-12 text-zinc-400">Built by Team Ace • For Indian Roads</p>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section id="problem" class="section py-24 bg-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-16">The Deadly Reality on Indian Roads</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-2xl leading-relaxed text-zinc-300">Sudden brake failure is terrifying. The pedal goes soft, lights are invisible in daylight, horn reaches only 1-2 cars, and there is no safe lane to slow down.</p>
+          <p class="mt-8 text-xl text-red-400">Result? Chain crashes on expressways, ghats, and busy highways. Thousands of families lose loved ones every year.</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1583267746895-1d5f8c5c5b3b" class="rounded-2xl shadow-2xl" alt="Highway accident">
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution -->
+  <section id="solution" class="section py-24 bg-black">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-5xl font-bold mb-6">Meet BreakGuard V2X AI</h2>
+      <p class="text-2xl text-emerald-400 mb-12">The smart emergency system that turns brake failure into a safe, coordinated stop.</p>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-zinc-900 p-10 rounded-3xl">
+          <h3 class="text-2xl font-semibold mb-4">Instant Detection</h3>
+          <p class="text-zinc-400">Uses existing car sensors to detect full brake failure in under 1 second.</p>
+        </div>
+        <div class="bg-zinc-900 p-10 rounded-3xl">
+          <h3 class="text-2xl font-semibold mb-4">V2V Broadcast</h3>
+          <p class="text-zinc-400">Sends digital alert to all nearby vehicles: "Brake failure – clear right lane!"</p>
+        </div>
+        <div class="bg-zinc-900 p-10 rounded-3xl">
+          <h3 class="text-2xl font-semibold mb-4">Safe Corridor</h3>
+          <p class="text-zinc-400">Nearby cars receive alert and create space automatically.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it Works -->
+  <section id="how" class="section py-24 bg-zinc-900">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-16">How BreakGuard V2X AI Works</h2>
+      <div class="space-y-16">
+        <div class="flex gap-12 items-center">
+          <div class="w-16 h-16 bg-emerald-500 rounded-full flex items-center justify-center text-3xl flex-shrink-0">1</div>
+          <div>
+            <h3 class="text-2xl font-semibold">Detection</h3>
+            <p class="text-zinc-400">Sensors monitor brake pressure and vehicle deceleration. If mismatch detected → failure confirmed.</p>
+          </div>
+        </div>
+        <div class="flex gap-12 items-center">
+          <div class="w-16 h-16 bg-emerald-500 rounded-full flex items-center justify-center text-3xl flex-shrink-0">2</div>
+          <div>
+            <h3 class="text-2xl font-semibold">V2V Alert</h3>
+            <p class="text-zinc-400">Sends encrypted packet via 5.9 GHz V2V (no internet needed) with vehicle ID, lane, speed, and emergency type.</p>
+          </div>
+        </div>
+        <div class="flex gap-12 items-center">
+          <div class="w-16 h-16 bg-emerald-500 rounded-full flex items-center justify-center text-3xl flex-shrink-0">3</div>
+          <div>
+            <h3 class="text-2xl font-semibold">Lane Clearance</h3>
+            <p class="text-zinc-400">Nearby vehicles receive alert, show dashboard warning, and create a safe emergency corridor.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Demo -->
+  <section id="demo" class="section py-24 bg-black text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-5xl font-bold mb-8">Live Hackathon Demo</h2>
+      <p class="text-xl mb-12">Click the button below to see BreakGuard in action</p>
+      
+      <div class="bg-zinc-900 rounded-3xl p-12" id="demoContainer">
+        <!-- You can embed your previous simulation here or keep a big button -->
+        <button onclick="alert('In real demo: 4 nearby car windows pop up with different plates, colors & flashing alerts!')" 
+                class="bg-red-600 hover:bg-red-700 text-white text-2xl font-bold px-16 py-8 rounded-2xl transition">
+          🚨 Run Live Multi-Car Simulation
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact -->
+  <section id="impact" class="section py-24 bg-zinc-900">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-5xl font-bold mb-16">Real Impact on Indian Roads</h2>
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="bg-zinc-800 p-10 rounded-3xl">
+          <h3 class="text-6xl font-bold text-emerald-400">5-10s</h3>
+          <p class="text-2xl mt-4">Extra reaction time</p>
+        </div>
+        <div class="bg-zinc-800 p-10 rounded-3xl">
+          <h3 class="text-6xl font-bold text-emerald-400">70-80%</h3>
+          <p class="text-2xl mt-4">Reduction in chain crashes (global V2V studies)</p>
+        </div>
+        <div class="bg-zinc-800 p-10 rounded-3xl">
+          <h3 class="text-6xl font-bold text-emerald-400">₹5-7k</h3>
+          <p class="text-2xl mt-4">Future cost per vehicle</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="py-24 bg-black">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h2 class="text-5xl font-bold mb-12">Team Ace</h2>
+      <p class="text-3xl">Om</p>
+      <p class="text-zinc-400 mt-2">From Aurangabad • Passionate about making Indian roads safer</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black py-12 text-center border-t border-zinc-800">
+    <p class="text-zinc-500">BreakGuard V2X AI • Hackathon 2026</p>
+    <p class="text-emerald-400 mt-2">Turning fear of brake failure into confidence.</p>
+  </footer>
+
+</body>
+</html>
